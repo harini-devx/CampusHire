@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Applications | CampusHire</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css?v=4">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#171B35">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            CampusHire
+        </div>
+
+        <p class="sidebar-label">ADMIN MENU</p>
+
+        <a href="admin-dashboard.html" class="sidebar-link">
+            ▦ Dashboard
+        </a>
+
+        <a href="manage-students.html" class="sidebar-link">
+            ♙ Manage Students
+        </a>
+
+        <a href="manage-companies.html" class="sidebar-link">
+            ▣ Manage Companies
+        </a>
+
+        <a href="manage-jobs.html" class="sidebar-link">
+            ⌕ Manage Jobs
+        </a>
+
+        <a href="manage-applications.html" class="sidebar-link active">
+            ▤ Applications
+        </a>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="sidebar-link" id="logoutButton">
+                ↪ Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <h3>Manage Applications</h3>
+                <p class="text-muted mb-0">
+                    View and manage student placement applications.
+                </p>
+            </div>
+        </header>
+
+        <!-- Applications Table -->
+        <section class="dashboard-section">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5>Student Applications</h5>
+
+                <span class="badge bg-primary" id="applicationCount">
+                    0 Applications
+                </span>
+            </div>
+
+            <div id="message"></div>
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-light">
+                        <tr>
+                            <th>Application ID</th>
+                            <th>Student ID</th>
+                            <th>Job ID</th>
+                            <th>Job Title</th>
+                            <th>Applied Date</th>
+                            <th>Status</th>
+                            <th>Update Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="applicationsTableBody">
+                        <tr>
+                            <td colspan="7" class="text-center">
+                                Loading applications...
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            © 2026 CampusHire. All Rights Reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/manage-applications.js"></script>
+
+<script src="/js/pwa.js"></script>
+</body>
+</html>

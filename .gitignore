@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Uploaded user files
+uploads/
+
+# Logs
+*.log
+
+# Database files
+*.sql
+*.db
+*.sqlite
+# Maven build output
+target/

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | CampusHire</title>
+
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=3">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#171B35">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <a href="index.html" class="sidebar-brand">
+            <span class="brand-icon">C</span>
+            <span>CampusHire</span>
+        </a>
+
+        <p class="sidebar-label">STUDENT WORKSPACE</p>
+
+        <nav class="sidebar-navigation">
+            <a href="student-dashboard.html" class="sidebar-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="student-profile.html" class="sidebar-link">
+                <span>♙</span> My Profile
+            </a>
+
+            <a href="browse-jobs.html" class="sidebar-link">
+                <span>⌕</span> Explore Jobs
+            </a>
+
+            <a href="my-applications.html" class="sidebar-link">
+                <span>▤</span> My Applications
+            </a>
+
+            <a href="resume-upload.html" class="sidebar-link">
+                <span>⇧</span> Resume Manager
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <span>✦</span>
+                <div>
+                    <strong>Keep moving forward!</strong>
+                    <small>Your next opportunity awaits.</small>
+                </div>
+            </div>
+
+            <a href="#" class="sidebar-link" id="logoutButton">
+                <span>↪</span> Sign Out
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div>
+                <span class="header-eyebrow">STUDENT PORTAL</span>
+                <h4>Dashboard Overview</h4>
+                <p>Your career journey, all in one place.</p>
+            </div>
+
+            <div class="header-profile">
+                <div class="student-avatar" id="studentInitial">S</div>
+            </div>
+        </header>
+
+        <!-- Welcome Banner -->
+        <section class="welcome-banner">
+
+            <div class="welcome-content">
+                <span class="welcome-tag">✦ YOUR FUTURE STARTS HERE</span>
+
+                <h2>Welcome back,<br>
+                    <span id="studentName">Student</span>!
+                </h2>
+
+                <p>
+                    Discover exciting career opportunities, track your
+                    applications and take the next step towards success.
+                </p>
+
+                <a href="browse-jobs.html" class="welcome-button">
+                    Explore Opportunities <span>→</span>
+                </a>
+            </div>
+
+            <div class="welcome-decoration">
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+                <div class="decoration-icon">✦</div>
+                <div class="decoration-caption">
+                    <strong>Dream. Apply. Achieve.</strong>
+                    <small>Build your career with CampusHire</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon blue">▤</div>
+                    <span class="stat-label">APPLICATIONS</span>
+                </div>
+
+                <h3 id="totalApplications">0</h3>
+                <p>Total Applications</p>
+                <small>Jobs you have applied for</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon green">✓</div>
+                    <span class="stat-label">SELECTED</span>
+                </div>
+
+                <h3 id="selectedApplications">0</h3>
+                <p>Selected Applications</p>
+                <small>Successful selections</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon orange">◷</div>
+                    <span class="stat-label">IN REVIEW</span>
+                </div>
+
+                <h3 id="pendingApplications">0</h3>
+                <p>Pending Applications</p>
+                <small>Waiting for a decision</small>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="header-eyebrow">GET STARTED</span>
+                    <h5>Explore Your Workspace</h5>
+                    <p>Everything you need to manage your placement journey.</p>
+                </div>
+            </div>
+
+            <div class="quick-actions-grid">
+
+                <a href="browse-jobs.html" class="quick-card">
+                    <div class="quick-icon purple">⌕</div>
+                    <div class="quick-card-content">
+                        <h6>Explore Jobs</h6>
+                        <p>Find opportunities that match your skills and interests.</p>
+                    </div>
+                    <span class="quick-arrow">↗</span>
+                </a>
+
+                <a href="my-applications.html" class="quick-card">
+                    <div class="quick-icon blue">▤</div>
+                    <div class="quick-card-content">
+                        <h6>Track Applications</h6>
+                        <p>Stay updated on the status of your applications.</p>
+                    </div>
+                    <span class="quick-arrow">↗</span>
+                </a>
+
+                <a href="student-profile.html" class="quick-card">
+                    <div class="quick-icon green">♙</div>
+                    <div class="quick-card-content">
+                        <h6>Manage Profile</h6>
+                        <p>Keep your academic and personal details updated.</p>
+                    </div>
+                    <span class="quick-arrow">↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <span>© 2026 CampusHire</span>
+            <span>Empowering Student Careers ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/student-dashboard.js"></script>
+<script src="/js/pwa.js"></script>
+</body>
+</html>
