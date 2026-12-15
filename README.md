@@ -112,3 +112,10 @@ The application shell can be cached for offline access. Backend services and dat
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+## 📸 Application Screenshots
+
+### Desktop View
+![CampusHire Desktop](screenshots/campushire-desktop.png)
+
+### Mobile View
+![CampusHire Mobile](screenshots/campushire-mobile.png)
