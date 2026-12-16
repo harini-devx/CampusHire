@@ -1,10 +1,10 @@
 
 /* =========================================================
    CAMPUSHIRE | ROYAL IVORY & MIDNIGHT
-   Unified Theme for Home, Authentication, Student & Admin
+   Unified Theme - Home, Authentication, Student & Admin
 ========================================================= */
 
-/* ===================== 1. THEME VARIABLES ===================== */
+/* 1. THEME VARIABLES */
 
 :root {
     --midnight: #171B35;
@@ -29,7 +29,7 @@
     --radius-lg: 23px;
 }
 
-/* ===================== 2. GLOBAL STYLES ===================== */
+/* 2. GLOBAL STYLES */
 
 * {
     box-sizing: border-box;
@@ -68,7 +68,7 @@ p {
     color: var(--muted);
 }
 
-/* ===================== 3. COMMON BUTTONS ===================== */
+/* 3. BUTTONS */
 
 .btn {
     font-weight: 600;
@@ -99,7 +99,6 @@ p {
 .btn-outline-primary:hover {
     background: var(--gold) !important;
     color: var(--midnight) !important;
-    border-color: var(--gold) !important;
 }
 
 .btn-outline-dark {
@@ -119,7 +118,7 @@ p {
     border-color: var(--gold) !important;
 }
 
-/* ===================== 4. HOME PAGE NAVBAR ===================== */
+/* 4. NAVBAR */
 
 .navbar {
     background: rgba(255, 255, 255, .96) !important;
@@ -164,7 +163,7 @@ p {
     border-color: var(--border);
 }
 
-/* ===================== 5. HOME PAGE HERO ===================== */
+/* 5. HOME HERO */
 
 .hero-section {
     position: relative;
@@ -225,8 +224,6 @@ p {
     margin: 0;
     font-size: 13px;
 }
-
-/* Hero visual */
 
 .hero-visual {
     position: relative;
@@ -328,7 +325,7 @@ p {
     border-radius: 50%;
 }
 
-/* ===================== 6. HOME ABOUT & FEATURES ===================== */
+/* 6. ABOUT & FEATURES */
 
 .section-padding {
     padding: 90px 0;
@@ -392,7 +389,7 @@ p {
     line-height: 1.8;
 }
 
-/* ===================== 7. HOME FOOTER ===================== */
+/* 7. FOOTER */
 
 .footer {
     padding: 42px 15px 30px;
@@ -413,7 +410,7 @@ p {
     color: #AAAABD;
 }
 
-/* ===================== 8. LOGIN & REGISTRATION ===================== */
+/* 8. LOGIN & REGISTRATION */
 
 .auth-page {
     min-height: 100vh;
@@ -514,7 +511,7 @@ p {
     font-size: 14px;
 }
 
-/* ===================== 9. DASHBOARD PAGE BASE ===================== */
+/* 9. DASHBOARD BASE */
 
 body.dashboard-page {
     min-height: 100vh;
@@ -537,7 +534,7 @@ body.dashboard-page {
     background: transparent !important;
 }
 
-/* ===================== 10. DASHBOARD SIDEBAR ===================== */
+/* 10. SIDEBAR */
 
 .sidebar {
     position: relative;
@@ -620,7 +617,7 @@ body.dashboard-page {
     color: #D7D6E2;
 }
 
-/* ===================== 11. DASHBOARD HEADER ===================== */
+/* 11. DASHBOARD HEADER */
 
 .dashboard-header {
     display: flex;
@@ -674,7 +671,7 @@ body.dashboard-page {
     box-shadow: 0 5px 16px rgba(197, 164, 109, .22);
 }
 
-/* ===================== 12. WELCOME BANNER ===================== */
+/* 12. WELCOME BANNER */
 
 .welcome-banner {
     position: relative;
@@ -746,7 +743,7 @@ body.dashboard-page {
     color: #D7D6E2;
 }
 
-/* ===================== 13. STATISTICS CARDS ===================== */
+/* 13. STATISTICS */
 
 .stat-card {
     height: 100%;
@@ -775,19 +772,23 @@ body.dashboard-page {
     font-size: 19px;
 }
 
-.stat-icon.blue {
-    background: #ECEBFA;
-    color: #62558D;
+/* Keep dashboard icon variants within the royal palette */
+
+.stat-icon.blue,
+.quick-icon.blue {
+    background: #EFEBF7;
+    color: var(--plum);
 }
 
-.stat-icon.green {
+.stat-icon.green,
+.quick-icon.green {
     background: #E8F1EA;
-    color: #64876C;
+    color: var(--success);
 }
 
 .stat-icon.orange {
     background: #F8EFDF;
-    color: #B18A4F;
+    color: #A48755;
 }
 
 .stat-label {
@@ -813,7 +814,7 @@ body.dashboard-page {
     color: var(--muted);
 }
 
-/* ===================== 14. DASHBOARD SECTIONS ===================== */
+/* 14. DASHBOARD SECTIONS */
 
 .dashboard-section {
     margin-bottom: 25px;
@@ -833,8 +834,6 @@ body.dashboard-page {
     color: var(--muted);
     font-size: 13px;
 }
-
-/* Quick action cards */
 
 .quick-card {
     height: 100%;
@@ -863,17 +862,11 @@ body.dashboard-page {
 
 .quick-icon.purple {
     background: #EFEBF7;
-    color: #75608F;
+    color: var(--plum);
 }
 
-.quick-icon.blue {
-    background: #E9EDF7;
-    color: #586D9D;
-}
-
-.quick-icon.green {
-    background: #E8F1EA;
-    color: #64876C;
+.quick-arrow {
+    color: #B18A4F;
 }
 
 .quick-card h6 {
@@ -886,11 +879,7 @@ body.dashboard-page {
     font-size: 13px;
 }
 
-.quick-arrow {
-    color: #B18A4F;
-}
-
-/* ===================== 15. FORMS ===================== */
+/* 15. DASHBOARD FORMS */
 
 .dashboard-page .form-label {
     color: var(--midnight);
@@ -903,7 +892,7 @@ body.dashboard-page {
     min-height: 43px;
     border: 1px solid #E4DFD7;
     border-radius: 9px;
-    background-color: #FFFFFF;
+    background-color: var(--white);
     color: var(--text);
     font-size: 14px;
 }
@@ -917,7 +906,7 @@ body.dashboard-page {
     min-height: 110px;
 }
 
-/* ===================== 16. GENERAL CARDS ===================== */
+/* 16. GENERAL CARDS */
 
 .dashboard-page .card {
     overflow: hidden;
@@ -940,9 +929,13 @@ body.dashboard-page {
 
 .dashboard-page .auth-card {
     max-width: 750px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
 }
 
-/* ===================== 17. TABLES ===================== */
+/* 17. TABLES */
 
 .dashboard-page .table-responsive {
     border-radius: 12px;
@@ -980,7 +973,7 @@ body.dashboard-page {
     box-shadow: none;
 }
 
-/* ===================== 18. BADGES & ALERTS ===================== */
+/* 18. BADGES & ALERTS */
 
 .dashboard-page .badge.bg-primary {
     background: var(--plum) !important;
@@ -1003,14 +996,7 @@ body.dashboard-page {
     color: #984C4C;
 }
 
-/* ===================== 19. PROFILE & UPLOAD ===================== */
-
-.dashboard-page .auth-card {
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    background: var(--white);
-    box-shadow: var(--shadow-md);
-}
+/* 19. PROFILE & UPLOAD */
 
 .dashboard-page input[type="file"] {
     padding: 10px;
@@ -1028,7 +1014,7 @@ body.dashboard-page {
     cursor: pointer;
 }
 
-/* ===================== 20. FOOTER ===================== */
+/* 20. FOOTER */
 
 .dashboard-footer {
     margin-top: 35px;
@@ -1039,7 +1025,7 @@ body.dashboard-page {
     text-align: center;
 }
 
-/* ===================== 21. RESPONSIVE DESIGN ===================== */
+/* 21. RESPONSIVE DESIGN */
 
 @media (max-width: 991px) {
     .dashboard-main {
